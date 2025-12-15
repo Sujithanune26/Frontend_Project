@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BankPro - Accounts</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="nav-left"><div class="logo">BankPro</div></div>
+      <ul class="nav-center">
+        <li><a href="accounts.html" class="active">Accounts</a></li>
+        <li><a href="transactions.html">Transactions</a></li>
+      </ul>
+      <div class="nav-right">
+        <span class="icon" title="Search">🔍</span>
+        <span class="icon" title="Profile">👤</span>
+      </div>
+    </nav>
+    <div class="banner" role="img" aria-label="Bank banner">
+      <div class="banner-text">
+        <h1>BankPro</h1>
+        <p>Manage Your Accounts</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="filters">
+      <section class="filter-panel">
+        <h3>Filter by Account Type</h3>
+        <label><input type="checkbox" /> Savings Account</label>
+        <label><input type="checkbox" /> Current Account</label>
+        <label><input type="checkbox" /> Fixed Deposit</label>
+        <label><input type="checkbox" /> Salary Account</label>
+      </section>
+
+      <section class="filter-panel">
+        <h3>Filter by Status</h3>
+        <label><input type="radio" name="status" /> Active</label>
+        <label><input type="radio" name="status" /> Inactive</label>
+      </section>
+
+      <section class="filter-panel">
+        <h3>Search Account</h3>
+        <input class="search" placeholder="Account number or name" aria-label="Search accounts" />
+      </section>
+    </aside>
+
+    <section class="accounts">
+      <div class="section-header">
+        <h2>Accounts</h2>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-top"><h4>Sujitha Nune</h4><span class="badge success">Active</span></div>
+          <div class="card-body"><p class="acc">Account No: <strong>1001223344</strong></p><p class="bal">Balance: <strong>₹ 54,320.00</strong></p></div>
+          <a class="view-btn" href="single-account.html">View Details</a>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><h4>Sadhvi Nune</h4><span class="badge muted">Inactive</span></div>
+          <div class="card-body"><p class="acc">Account No: <strong>1001223345</strong></p><p class="bal">Balance: <strong>₹ 2,350.00</strong></p></div>
+          <a class="view-btn" href="single-account.html">View Details</a>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><h4>Sahith boosa</h4><span class="badge success">Active</span></div>
+          <div class="card-body"><p class="acc">Account No: <strong>1001223346</strong></p><p class="bal">Balance: <strong>₹ 125,000.00</strong></p></div>
+          <a class="view-btn" href="single-account.html">View Details</a>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><h4>Varshini Ganji</h4><span class="badge success">Active</span></div>
+          <div class="card-body"><p class="acc">Account No: <strong>1001223347</strong></p><p class="bal">Balance: <strong>₹ 8,700.00</strong></p></div>
+          <a class="view-btn" href="single-account.html">View Details</a>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><h4>Laxmi Hasini</h4><span class="badge success">Active</span></div>
+          <div class="card-body"><p class="acc">Account No: <strong>1001223348</strong></p><p class="bal">Balance: <strong>₹ 45,600.00</strong></p></div>
+          <a class="view-btn" href="single-account.html">View Details</a>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><h4>Sai Charan</h4><span class="badge muted">Inactive</span></div>
+          <div class="card-body"><p class="acc">Account No: <strong>1001223349</strong></p><p class="bal">Balance: <strong>₹ 0.00</strong></p></div>
+          <a class="view-btn" href="single-account.html">View Details</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <section class="partners">
+    <h3>Partner Banks</h3>
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <div class="logo">IC</div><div class="logo">HDFC</div><div class="logo">SBI</div><div class="logo">PNB</div><div class="logo">Axis</div><div class="logo">KOTAK</div><div class="logo">IDBI</div>
+        <div class="logo">IC</div><div class="logo">HDFC</div><div class="logo">SBI</div><div class="logo">PNB</div><div class="logo">Axis</div><div class="logo">KOTAK</div><div class="logo">IDBI</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <div class="newsletter-inner">
+      <div><h3>NEWSLETTER</h3><p>Get monthly updates, offers and banking tips.</p></div>
+      <div class="newsletter-form"><input type="email" placeholder="Enter your email" /><button class="btn">Subscribe</button></div>
+    </div>
+  </section>
+
+  <section class="services">
+    <div class="service"><div class="icon">🛡️</div><h4>Secure Banking</h4><p>Bank-grade security for your account.</p></div>
+    <div class="service"><div class="icon">🎧</div><h4>24x7 Support</h4><p>Support available round-the-clock.</p></div>
+    <div class="service"><div class="icon">⚡</div><h4>Fast Transactions</h4><p>Quick transfers and settlements.</p></div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="bankbox">BANKPRO</div>
+      <div class="contact">
+        <p>Address: 12 Finance Street, Mumbai, India</p>
+        <p>Phone: +91 22 1234 5678</p>
+        <p>Email: support@bankpro.example</p>
+      </div>
+      <div class="socials"><span title="Facebook">f</span><span title="Twitter">t</span><span title="YouTube">▶</span><span title="LinkedIn">in</span><span title="Instagram">📸</span></div>
+    </div>
+    <div class="footer-bottom">&copy; 2025 BankPro. All rights reserved.</div>
+  </footer>
+</body>
+</html>
